@@ -1,0 +1,12 @@
+allowed_origins:
+  - linkedin.com
+  - www.linkedin.com
+  - localhost
+allow_actions:
+  - read
+  - stage
+  - submit
+default_dry_run: true
+require_human_confirm_for_submit: true
+submit_token_env_var: MCP_BROWSER_OPERATOR_CONFIRM_TOKEN
+receipt_dir: ./receipts
