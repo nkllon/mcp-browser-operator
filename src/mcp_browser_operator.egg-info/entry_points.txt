@@ -1,2 +1,0 @@
-[console_scripts]
-mcp-browser-operator = mcp_browser_operator.server:main
